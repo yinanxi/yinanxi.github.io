@@ -30,7 +30,9 @@ latest_posts:
   }
 </style>
 
-Hi! 👋 I am an undergraduate at **[Huazhong University of Science and Technology (HUST)](https://www.hust.edu.cn/)**, pursuing a B.Eng. in Biomedical Engineering and a second bachelor's degree in Computer Science and Technology, with graduation expected in June 2027.
+Hi! 👋 I am an undergraduate at **[Huazhong University of Science and Technology (HUST)](https://www.hust.edu.cn/)**, pursuing a B.Eng. in Biomedical Engineering, a second bachelor's degree in Computer Science and Technology, and a micro-major in Artificial Intelligence, Data Science, and Intelligent Computing, with graduation expected in June 2027.
+
+My research interests center on **AI for Science**, particularly AI-driven biological discovery. I aim to connect generative modeling, autonomous experimentation, and feedback-driven learning to close the loop between scientific design, experimental validation, and discovery.
 
 At **[MAIR Lab, HUST](https://mair-lab-hust.github.io/)**, I am fortunate to work with [Prof. Zhiyuan Ma](https://ponymzy.github.io/) on diffusion-model alignment, while leading the development of the Code Tutor agent for [EduNexus](/projects/edunexus/), a multi-agent learning platform. In summer 2025, I was fortunate to be a visiting student at the [Department of Electrical and Computer Engineering, North Carolina State University](https://ece.ncsu.edu/). In summer 2026, I joined [United Imaging Healthcare](https://www.united-imaging.com/en/) as a research intern, where I worked on an autonomous ultrasound scanning robot.
 
@@ -39,6 +41,12 @@ Beyond research, I enjoy tennis 🎾, traveling 🌌, debating 🎙️, piano �
 I dream of traveling through space, but if that dream remains beyond my reach, I hope to see my robots carry our imagination with them—helping us explore and understand our world for the betterment of humanity.
 
 [Email](mailto:yinanxi010502@gmail.com) · [Google Scholar](https://scholar.google.com/citations?user=Y3Cx1I0AAAAJ&hl=en) · [GitHub](https://github.com/yinanxi) · [LinkedIn](https://www.linkedin.com/in/nanxi-yi-b157ab288/) · [CV](/assets/pdf/Nanxi_Yi_CV.pdf)
+
+### Research Interests
+
+- **Generative AI for Biology:** protein and DNA sequence generation, variable-length generative modeling, protein design, and drug discovery.
+- **Autonomous Experimentation:** embodied AI, robot learning, and laboratory automation for autonomous wet-lab experiments.
+- **Active Learning for Science:** uncertainty-aware experiment selection, sequential decision-making, and continuous model refinement from experimental feedback.
 
 ### News
 
@@ -55,12 +63,6 @@ I dream of traveling through space, but if that dream remains beyond my reach, I
   <div><strong>Nov 2025</strong></div>
   <div>Our team received a <strong>National Special Prize</strong> (Top 0.03% nationwide) in the China “Challenge Cup” National College Students’ Extracurricular Academic Science and Technology Works Competition! 🏆</div>
 </div>
-
-### Research Interests
-
-- **World models & generative modeling:** diffusion and flow models, reward guidance and alignment, multimodal generation.
-- **Generative policies & physical AI:** vision-language-action models, diffusion policies, embodied agents, spatial intelligence, and 3D perception.
-- **Generative modeling for biology:** protein and DNA generation, variable-length generation, and autonomous laboratories for drug discovery.
 
 ### Projects
 
