@@ -9,10 +9,10 @@ last_name: Yi
 contact_note: >
   The best way to reach me is by email.
 description: >
-  Nanxi Yi is an undergraduate researcher at HUST interested in AI for Science, generative AI for biology, autonomous experimentation, and active learning for scientific discovery.
+  Nanxi Yi is an undergraduate researcher at HUST interested in AI for Science, generative AI for biology, autonomous scientific experimentation, surgical AI, medical robotics, and adaptive learning.
 footer_text: >
   Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a> and Jekyll.
-keywords: Nanxi Yi, HUST, AI for Science, generative AI for biology, protein design, drug discovery, autonomous experimentation, laboratory automation, active learning, diffusion models, embodied AI
+keywords: Nanxi Yi, HUST, AI for Science, generative AI for biology, protein design, drug discovery, autonomous experimentation, laboratory automation, surgical AI, medical robotics, active learning, continual learning, reinforcement learning, embodied AI
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🌈
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
