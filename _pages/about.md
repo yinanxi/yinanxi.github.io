@@ -46,7 +46,7 @@ I dream of traveling through space, but if that dream remains beyond my reach, I
 
 - **Generative AI for Biology:** protein and DNA sequence generation, variable-length generative modeling, protein design, and drug discovery.
 - **Autonomous Scientific Experimentation:** scientific agents, embodied AI, laboratory robotics, and automated wet-lab experimentation.
-- **Surgical AI & Medical Robotics:** surgical scene understanding, image-guided intervention, robotic task automation, and human–robot collaboration.
+- **Surgical AI & Medical Robotics:** dexterous surgical manipulation, tactile and multimodal perception, and embodied intelligence across macro- and microscale robotic systems.
 - **Adaptive Learning & Decision-Making:** active learning, continual learning, reinforcement learning, and uncertainty-aware sequential decision-making from experimental and clinical feedback.
 
 ### News
