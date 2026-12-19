@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Generative AI, biomedical engineering, and medical imaging.
+description: Diffusion model alignment, wireless neuromodulation, and deep learning for ultrasound imaging.
 nav: true
 nav_order: 2
 ---

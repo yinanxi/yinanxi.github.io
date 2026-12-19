@@ -1,17 +1,20 @@
 ---
 layout: page
-title: "LeakXplorer: Privacy Leak Detection"
+title: "LeakXplorer: Privacy Leak Detection with Static Analysis and LLMs"
 permalink: /projects/leakxplorer/
 importance: 5
-period: "Summer 2025"
-role: "GEARS Summer Research Program \u00b7 NC State University"
-description: "Combining static analysis and language-model reasoning to detect privacy leaks in software repositories."
+period: "Jul – Aug 2025"
+role: "Research Intern · GEARS Summer Program, NC State University"
+category: research
+description: "I developed a tool that flags potential privacy leaks in code changes and helps reviewers inspect and label each finding."
 ---
 
-Advisor: **Bowen Xu**.
+_Jul – Aug 2025 · Research Intern · GEARS Summer Program, NC State University_
 
-I developed a privacy-leak detection pipeline combining **layered regex filters**, **GumTree AST differencing**, and **GPT-4o semantic reasoning** on real software repositories.
+Advisor: **Prof. Bowen Xu**
 
-I also built a **FastAPI/React** annotation and commit-diff visualization system, with **MySQL** for experiment and data tracking.
+During the GEARS Summer Program, I combined static analysis with language-model reasoning to study privacy leaks in software repositories.
+
+I built a review interface that displays code changes alongside candidate findings so reviewers can label them and track experiments. The system uses FastAPI, React, and MySQL.
 
 [Code](https://github.com/maxxbw54/gears-2025Summer)

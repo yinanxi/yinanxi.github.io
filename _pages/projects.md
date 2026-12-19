@@ -2,14 +2,20 @@
 layout: page
 title: research
 permalink: /projects/
-description: Selected research and engineering projects.
+description: Selected work in machine learning, biomedical engineering, and robotics.
 nav: true
 nav_order: 3
 ---
 
 {% assign projects = site.projects | sort: "importance" %}
-{% for project in projects %}
-## [{{ project.title }}]({{ project.url | relative_url }})
+{% assign sections = "research,industry" | split: "," %}
+{% for section in sections %}
+{% assign entries = projects | where: "category", section %}
+{% if entries.size > 0 %}
+## {{ section | capitalize }} Experience
+
+{% for project in entries %}
+### [{{ project.title }}]({{ project.url | relative_url }})
 
 _{{ project.period }} · {{ project.role }}_
 
@@ -18,4 +24,6 @@ _{{ project.period }} · {{ project.role }}_
 [Read more →]({{ project.url | relative_url }})
 
 ---
+{% endfor %}
+{% endif %}
 {% endfor %}

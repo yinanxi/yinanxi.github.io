@@ -1,17 +1,20 @@
 ---
 layout: page
-title: "3D Gaussian Splatting for Medical Image Registration"
+title: "Multimodal Medical Image Registration with 3D Gaussian Splatting"
 permalink: /projects/gaussian-registration/
-importance: 4
-period: "Spring 2025"
-role: "Undergraduate Innovation Project \u00b7 HUST"
-description: "A multimodal registration pipeline built with sparse Gaussian deformation and adaptive density control."
+importance: 3
+period: "Jan – Jun 2025"
+role: "Project Leader · Undergraduate Innovation Project, HUST"
+category: research
+description: "I led the development of a registration method that aligns medical images across modalities while preserving fine anatomical boundaries."
 ---
 
-Advisor: **Xuming Zhang**.
+_Jan – Jun 2025 · Project Leader · Undergraduate Innovation Project, HUST_
 
-I built a three-stage registration pipeline combining **sparse Gaussian deformation**, **multi-scale adaptive density control**, and **NCC/TVD-regularized optimization**.
+Advisor: **Prof. Xuming Zhang**
 
-Gradient-guided densification and pruning improve fine-detail regions. Structural segmentation emphasizes organ boundaries and functional regions without requiring large-scale pre-annotations.
+I led the design and implementation of a three-stage pipeline combining sparse Gaussian deformation, multi-scale adaptive density control, and NCC/TVD-regularized optimization.
+
+I used image gradients to guide where to add or prune Gaussians. Incorporating structural segmentation into the loss helped preserve organ boundaries without requiring large-scale manual annotation.
 
 [Code](https://github.com/yinanxi/GaussianSplatting4MMReg)
