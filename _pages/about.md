@@ -36,9 +36,7 @@ My research interests center on **AI for Science**, with a particular focus on t
 
 At **[MAIR Lab, HUST](https://mair-lab-hust.github.io/)**, I am fortunate to work with [Prof. Zhiyuan Ma](https://ponymzy.github.io/) on diffusion-model alignment, while leading the development of the Code Tutor agent for [EduNexus](/projects/edunexus/), a multi-agent learning platform. In summer 2025, I was fortunate to be a visiting student at the [Department of Electrical and Computer Engineering, North Carolina State University](https://ece.ncsu.edu/). In summer 2026, I joined [United Imaging Healthcare](https://www.united-imaging.com/en/) as a research intern, where I worked on an autonomous ultrasound scanning robot.
 
-Beyond research, I enjoy tennis 🎾, traveling 🌌, debating 🎙️, piano 🎹, and nature photography 📷. I am always excited to meet curious people and explore new collaborations, so feel free to email me with a research idea—or simply to say hello.
-
-I dream of traveling through space, but if that dream remains beyond my reach, I hope to see my robots carry our imagination with them—helping us explore and understand our world for the betterment of humanity.
+Beyond research, I enjoy tennis 🎾, debating 🎙️, traveling 🌌, piano 🎹, and nature photography 📷. I am always excited to meet curious people and explore new collaborations, so feel free to email me with a research idea—or simply to say hello.
 
 [Email](mailto:yinanxi010502@gmail.com) · [Google Scholar](https://scholar.google.com/citations?user=Y3Cx1I0AAAAJ&hl=en) · [GitHub](https://github.com/yinanxi) · [LinkedIn](https://www.linkedin.com/in/nanxi-yi-b157ab288/) · [CV](/assets/pdf/Nanxi_Yi_CV.pdf)
 
