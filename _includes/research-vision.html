@@ -25,7 +25,7 @@
         <div id="ny-learn"><strong>Adaptive Learning &amp; Decision-Making</strong>Active learning, continual learning, reinforcement learning, and uncertainty-aware sequential decision-making from experimental and clinical feedback.</div>
       </div>
     </div>
-    <div class="ny-hint">Select a research area to explore</div>
+    <div class="ny-hint">Click a research area to explore</div>
   </div>
   <div class="ny-detail" aria-live="polite" aria-atomic="true"></div>
 </div>
@@ -291,7 +291,7 @@
         detail.scrollIntoView({block:"nearest",behavior:motion.matches?"instant":"smooth"});
       }
     }
-    hint.textContent=active<0?"Select a research area to explore":"Select again to close";
+    hint.textContent=active<0?"Click a research area to explore":"Click again to close";
     draw();
   }
   topics.forEach((b,i)=>{
