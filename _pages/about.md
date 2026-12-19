@@ -50,7 +50,7 @@ I envision a future in which human and machine intelligence co-evolve, expanding
 
 <div style="display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 2rem; row-gap: 1rem; margin: 1.25rem 0 2rem;">
   <div><strong>Sep 2026</strong></div>
-  <div>Our work <a href="/projects/tmpo/"><strong>TMPO</strong></a> was accepted as a <strong>poster</strong> at <strong>NeurIPS 2026</strong>! 🎉🎉</div>
+  <div>Our work <a href="/projects/tmpo/"><strong>TMPO</strong></a> was accepted as a <strong>poster</strong> at <strong>NeurIPS 2026</strong>! 🎉</div>
 
   <div><strong>Sep 2026</strong></div>
   <div>I received the <strong>HUST Science and Technology Innovation Scholarship</strong>.</div>
