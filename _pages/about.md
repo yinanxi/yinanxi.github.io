@@ -38,7 +38,7 @@ At **[MAIR Lab, HUST](https://mair-lab-hust.github.io/)**, I am fortunate to wor
 
 Beyond research, I enjoy tennis 🎾, debating 🎙️, traveling 🌌, piano 🎹, and nature photography 📷. I am always excited to meet curious people and explore new collaborations, so feel free to email me with a research idea—or simply to say hello.
 
-I dream of traveling through space, but if that dream remains beyond my reach, I hope to see my robots carry our imagination with them—helping us explore and understand our world for the betterment of humanity.
+I envision a future in which human and machine intelligence co-evolve, expanding our capacity to understand life, transcend our existing limitations, and explore the vastness of the universe. I dream of traveling through space, but if that dream remains beyond my reach, I hope to see my robots carry our imagination with them—helping us explore and understand our world for the betterment of humanity.
 
 [Email](mailto:yinanxi010502@gmail.com) · [Google Scholar](https://scholar.google.com/citations?user=Y3Cx1I0AAAAJ&hl=en) · [GitHub](https://github.com/yinanxi) · [LinkedIn](https://www.linkedin.com/in/nanxi-yi-b157ab288/) · [CV](/assets/pdf/Nanxi_Yi_CV.pdf)
 
@@ -47,6 +47,7 @@ I dream of traveling through space, but if that dream remains beyond my reach, I
 - **Generative AI for Biology:** protein and DNA sequence generation, variable-length generative modeling, protein design, and drug discovery.
 - **Autonomous Scientific Experimentation:** scientific agents, embodied AI, laboratory robotics, and automated wet-lab experimentation.
 - **Surgical AI & Medical Robotics:** dexterous surgical manipulation, tactile and multimodal perception, and embodied intelligence across macro- and microscale robotic systems.
+- **Neurotechnology & Brain–Computer Interfaces:** neural signal decoding, bidirectional brain–machine interfaces, human–machine co-adaptation, and cognitive and sensorimotor augmentation.
 - **Adaptive Learning & Decision-Making:** active learning, continual learning, reinforcement learning, and uncertainty-aware sequential decision-making from experimental and clinical feedback.
 
 ### News
