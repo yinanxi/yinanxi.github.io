@@ -30,7 +30,7 @@ latest_posts:
   }
 </style>
 
-Hi! 👋 I am an undergraduate at **[Huazhong University of Science and Technology (HUST)](https://www.hust.edu.cn/)**, pursuing a B.Eng. in Biomedical Engineering, a second bachelor's degree in Computer Science and Technology, and a micro-major in Artificial Intelligence, Data Science, and Intelligent Computing, with graduation expected in June 2027.
+Hi 👋 I am an undergraduate at **[Huazhong University of Science and Technology (HUST)](https://www.hust.edu.cn/)**, pursuing a B.Eng. in Biomedical Engineering, a second bachelor's degree in Computer Science and Technology, and a micro-major in Artificial Intelligence, Data Science, and Intelligent Computing, with graduation expected in June 2027.
 
 My interest in **AI for Science** centers on how intelligent systems use feedback to decide what to do next. I want to connect generative models with autonomous labs so that experimental results guide the next round of protein design. I’m also drawn to surgical robots that refine their movements through touch and brain–computer interfaces that adapt alongside their users.
 
