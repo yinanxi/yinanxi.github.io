@@ -1,0 +1,316 @@
+<div id="ny-cosmos" markdown="0">
+  <div class="ny-sky">
+    <canvas aria-hidden="true"></canvas>
+    <div class="ny-core">AI <i>for</i> Science</div>
+    <button type="button" class="ny-pause" aria-label="Pause animation" title="Pause animation" hidden></button>
+    <div class="ny-topics">
+      <div style="--x:22%;--y:22%;--mx:25%;--my:12%;--tone:#76eee4">
+        <button type="button" aria-controls="ny-bio" aria-expanded="false">Generative AI<br>for Biology</button>
+        <div id="ny-bio"><strong>Generative AI for Biology</strong>Protein and DNA sequence generation, variable-length generative modeling, protein design, and drug discovery.</div>
+      </div>
+      <div style="--x:78%;--y:22%;--mx:75%;--my:12%;--tone:#c8acff">
+        <button type="button" aria-controls="ny-lab" aria-expanded="false">Autonomous<br>Experimentation</button>
+        <div id="ny-lab"><strong>Autonomous Scientific Experimentation</strong>Scientific agents, embodied AI, laboratory robotics, and automated wet-lab experimentation.</div>
+      </div>
+      <div style="--x:17%;--y:67%;--mx:24%;--my:64%;--tone:#87caff">
+        <button type="button" aria-controls="ny-robot" aria-expanded="false">Surgical AI &amp;<br>Medical Robotics</button>
+        <div id="ny-robot"><strong>Surgical AI &amp; Medical Robotics</strong>Dexterous surgical manipulation, tactile and multimodal perception, and embodied intelligence across macro- and microscale robotic systems.</div>
+      </div>
+      <div style="--x:83%;--y:67%;--mx:76%;--my:64%;--tone:#ffafc6">
+        <button type="button" aria-controls="ny-neuro" aria-expanded="false">Brain–Computer<br>Interfaces</button>
+        <div id="ny-neuro"><strong>Neurotechnology &amp; Brain–Computer Interfaces</strong>Neural signal decoding, bidirectional brain–machine interfaces, human–machine co-adaptation, and cognitive and sensorimotor augmentation.</div>
+      </div>
+      <div style="--x:50%;--y:78%;--mx:50%;--my:84%;--tone:#ffd19a">
+        <button type="button" aria-controls="ny-learn" aria-expanded="false">Adaptive Learning<br>&amp; Decision-Making</button>
+        <div id="ny-learn"><strong>Adaptive Learning &amp; Decision-Making</strong>Active learning, continual learning, reinforcement learning, and uncertainty-aware sequential decision-making from experimental and clinical feedback.</div>
+      </div>
+    </div>
+    <div class="ny-hint">Select a research area to explore</div>
+  </div>
+  <div class="ny-detail" aria-live="polite" aria-atomic="true"></div>
+</div>
+<style>
+#ny-cosmos { clear:both; margin:1.2rem 0 0; container-type:inline-size; }
+#ny-cosmos .ny-sky { position:relative; isolation:isolate; overflow:hidden; border-radius:16px; color:#fff; background:#070e20; }
+#ny-cosmos canvas,#ny-cosmos .ny-core,#ny-cosmos .ny-hint,#ny-cosmos [hidden],#ny-cosmos:not(.ny-on) button { display:none; }
+#ny-cosmos:not(.ny-on) .ny-topics { padding:1.5rem; }
+#ny-cosmos:not(.ny-on) .ny-topics>div+div { margin-top:1rem; }
+#ny-cosmos strong { display:block; margin-bottom:.25em; }
+#ny-cosmos.ny-on .ny-sky { height:clamp(426px,48cqw,500px); }
+#ny-cosmos.ny-on canvas { display:block; position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+#ny-cosmos.ny-on .ny-core { display:block; position:absolute; top:41%; left:50%; transform:translate(-50%,-50%); font:normal clamp(24px,3.5cqw,36px)/1.1 Georgia,"Times New Roman",serif; white-space:nowrap; letter-spacing:-.035em; text-shadow:0 1px 12px #060e20; }
+#ny-cosmos .ny-core i { font-family:inherit; font-size:.85em; font-weight:400; }
+#ny-cosmos.ny-on .ny-hint { display:block; position:absolute; left:18px; bottom:14px; color:#bdcbe2; font:400 12px/1.3 Roboto,Arial,sans-serif; }
+#ny-cosmos button { appearance:none; position:absolute; cursor:pointer; border:0; background:none; padding:0; margin:0; color:#f3f7ff; font:500 clamp(14px,1.65cqw,17px)/1.28 Roboto,Arial,sans-serif; text-align:center; text-transform:none; letter-spacing:0; box-shadow:none; border-radius:9px; }
+#ny-cosmos .ny-topics button { width:29%; left:var(--x); top:var(--y); padding:67px 0 5px; transform:translate(-50%,-30px); box-sizing:border-box; text-shadow:0 1px 5px #030a1c,0 0 10px #030a1c; transition:color .25s; }
+#ny-cosmos button:focus-visible { outline:2px solid var(--tone,#fff); outline-offset:1px; }
+#ny-cosmos .ny-topics button:is(:hover,:focus-visible,[aria-expanded=true]) { color:var(--tone); }
+#ny-cosmos .ny-pause { right:9px; top:9px; width:38px; height:38px; border-radius:50%; border:1px solid #ffffff3d; background:#070e2099; }
+#ny-cosmos .ny-pause:before { content:""; display:block; box-sizing:content-box; width:4px; height:12px; border-inline:3px solid #e1eafa; margin:auto; }
+#ny-cosmos .ny-pause.ny-play:before { width:0; height:0; border:7px solid transparent; border-left:10px solid #e1eafa; border-right:none; transform:translateX(1px); }
+#ny-cosmos .ny-pause:hover { background:#29344c; }
+#ny-cosmos .ny-detail:not(:empty) { margin:1.1rem .3rem 0; padding:0 0 0 1rem; border-left:3px solid var(--tone); font-size:1rem; line-height:1.5; }
+@container (max-width:760px) {
+  #ny-cosmos.ny-on .ny-sky { height:565px; }
+  #ny-cosmos .ny-topics button { width:47%; top:var(--my); left:var(--mx); padding-top:59px; font-size:clamp(13px,3.65cqw,16px); }
+  #ny-cosmos.ny-on .ny-hint { top:12px; left:14px; bottom:auto; font-size:11px; }
+  #ny-cosmos.ny-on .ny-core { top:40%; font-size:clamp(22px,6.3cqw,30px); }
+  #ny-cosmos .ny-pause { right:5px; top:3px; width:34px; height:34px; }
+}
+@container (max-width:340px) {
+  #ny-cosmos.ny-on .ny-sky { height:600px; }
+  #ny-cosmos .ny-topics button { font-size:12px; }
+}
+@media (prefers-reduced-motion:reduce) { #ny-cosmos .ny-topics button { transition:none; } }
+@media print {
+  #ny-cosmos.ny-on .ny-sky { height:auto; color:inherit; background:transparent; }
+  #ny-cosmos.ny-on :is(button,canvas,.ny-core,.ny-hint) { display:none; }
+  #ny-cosmos.ny-on .ny-topics [hidden] { display:block; margin-bottom:.6em; }
+  #ny-cosmos .ny-detail { display:none; }
+}
+</style>
+<script>
+(function () {
+  "use strict";
+  const root = document.getElementById("ny-cosmos");
+  const sky = root.querySelector(".ny-sky");
+  const surface = sky.querySelector("canvas");
+  const ctx = surface.getContext("2d");
+  if (!ctx || !window.Path2D || !window.ResizeObserver || !CSS.supports("container-type","inline-size")) return;
+  const topics = Array.from(root.querySelectorAll(".ny-topics button"));
+  const detail = root.querySelector(".ny-detail");
+  const pause = root.querySelector(".ny-pause");
+  const hint = root.querySelector(".ny-hint");
+  const motion = matchMedia("(prefers-reduced-motion: reduce)");
+  const tau = 2 * Math.PI;
+  const glyphs = [
+    "M-16 10C-3 16 11 4 6-8Q4-13 10-17 M-10 17Q-4 13-6 8C-11-4 3-16 16-10 M-11 10L-6 15 M-6 5L-1 10 M-6-2L2 6 M-2-6L6 2 M1-10L6-5 M6-15L11-10",
+    "M-7-15H7 M-5-15V-5L-15 11Q-17 15-12 15H12Q17 15 15 11L5-5V-15 M-10 3C-4 0 3 7 10 3 M-5 8H-4 M3 10H4 M0-3H.5 M11-10H17 M14-13V-7",
+    "M-16 15H4 M-13 15V10H1V15 M-11 10L-14-3Q-14-7-10-8L4-15Q9-17 11-12L16-3L11 0L5-8L-6-3L-4 10 M11 0L9 5L12 9 M16-3L20 0L19 5 M-8-3A2 2 0 1 0-12-3A2 2 0 1 0-8-3 M9-11A2 2 0 1 0 5-11A2 2 0 1 0 9-11",
+    "M-1-12C-1-18-10-17-10-11Q-16-9-14-4Q-20 1-14 6Q-15 12-9 12C-7 18-1 16-1 12Z M-10-11Q-10-7-6-7 M-14-4Q-9-5-9 0 M-14 6Q-9 6-8 3 M-1 7Q-6 5-7 10 M3-9H7L10-13 M3-4H12 M3 2H15 M3 7H8L12 12 M3 12V14 M13-14A1.7 1.7 0 1 0 9.6-14A1.7 1.7 0 1 0 13-14 M16-4A1.7 1.7 0 1 0 12.6-4A1.7 1.7 0 1 0 16-4 M18 2A1.7 1.7 0 1 0 14.6 2A1.7 1.7 0 1 0 18 2 M15 13A1.7 1.7 0 1 0 11.6 13A1.7 1.7 0 1 0 15 13",
+    "M-15 1A15 15 0 0 1 12-9L13-14 M12-9L6-9 M15-1A15 15 0 0 1-12 9L-13 14 M-12 9H-6 M-10 1H-5L-2-6L2 6L5-1H10"
+  ].map(d => new Path2D(d));
+  let width, height, cx, cy, radius, dpr, mobile, nodes, stars, backdrop, dust;
+  let seed, active=-1, hover=-1, elapsed=0, last=0, frame=0, visible=true, stopped=motion.matches;
+  function rand() {
+    seed=(Math.imul(seed,1664525)+1013904223)>>>0;
+    return seed/4294967296;
+  }
+  function normal() { return rand()+rand()+rand()-1.5; }
+  function layer(w,h) {
+    const canvas=document.createElement("canvas");
+    canvas.width=Math.round(w*dpr);
+    canvas.height=Math.round(h*dpr);
+    const g=canvas.getContext("2d");
+    g.scale(dpr,dpr);
+    return g;
+  }
+  function dot(g,x,y,r,color) {
+    g.fillStyle=color;
+    g.beginPath(); g.arc(x,y,r,0,tau); g.fill();
+  }
+  function halo(g,x,y,size,color) {
+    const paint=g.createRadialGradient(x,y,0,x,y,size);
+    paint.addColorStop(0,color);
+    paint.addColorStop(1,color.slice(0,7)+"00");
+    g.fillStyle=paint;
+    g.fillRect(x-size,y-size,2*size,2*size);
+  }
+  function spark(g,x,y,r,color) {
+    halo(g,x,y,r*3,color+"55");
+    g.fillStyle=color;
+    g.beginPath();
+    g.moveTo(x-r,y); g.quadraticCurveTo(x,y,x,y-r*1.42);
+    g.quadraticCurveTo(x,y,x+r,y); g.quadraticCurveTo(x,y,x,y+r*1.42);
+    g.quadraticCurveTo(x,y,x-r,y); g.fill();
+    dot(g,x,y,.95,"#ffffff");
+  }
+  /* Paint the sky and the two spiral arms once per layout change. */
+  function texture() {
+    seed=7348;
+    const g=layer(width,height);
+    g.fillStyle="#060e21"; g.fillRect(0,0,width,height);
+    halo(g,cx,cy,width*.57,"#25356c96");
+    halo(g,width*.02,height*.94,width*.45,"#24578760");
+    halo(g,width*.94,height*.1,width*.4,"#62358059");
+    halo(g,cx-radius*.7,cy,radius*1.45,"#186d9577");
+    halo(g,cx+radius*.7,cy,radius*1.5,"#824a9d68");
+    const count=width*height/200;
+    for(let n=0;n<count;n++){
+      g.globalAlpha=.1+.5*rand();
+      dot(g,rand()*width,rand()*height,.2+rand()**4*.85,"#e7f4ff");
+    }
+    g.globalAlpha=1;
+    stars=[];
+    for(let n=0;n<count/70;n++) stars.push([width*rand(),height*rand(),1+3.2*rand(),rand()*tau]);
+    backdrop=g.canvas;
+    const disk=layer(4*radius,4*radius);
+    disk.translate(radius*2,radius*2);
+    disk.globalCompositeOperation="lighter";
+    const tones=[["#45cffe","#99faee","#7bb7fc"],["#ff9cae","#caa1ff","#ffdfbd"]];
+    for(let arm=0;arm<2;arm++){
+      for(let n=0;n<14000;n++){
+        const t=rand(), spread=normal()*(n%4===0 ? .29 : .084);
+        const angle=t*4.35+Math.PI*arm+spread+.36;
+        const r=(.65+t**1.6*.89+spread*.35+normal()*.042)*radius;
+        const x=r*Math.cos(angle),y=r*Math.sin(angle);
+        disk.globalAlpha=Math.sin(t*Math.PI)**.6*(.09+.65*rand()**3);
+        const col=tones[arm][Math.floor(rand()*3)];
+        dot(disk,x,y,Math.max(.32,radius/290)*(.4+rand()**3*1.75),col);
+        if(n%170===0) halo(disk,x,y,radius*.16,col+"68");
+      }
+    }
+    dust=disk.canvas;
+  }
+  function resize() {
+    const bounds=sky.getBoundingClientRect();
+    if(!bounds.width || !bounds.height || (width===bounds.width && height===bounds.height && dpr===Math.min(2,window.devicePixelRatio||1))) return;
+    width=bounds.width; height=bounds.height;
+    dpr=Math.min(2,window.devicePixelRatio||1);
+    surface.width=Math.round(width*dpr); surface.height=Math.round(height*dpr);
+    ctx.scale(dpr,dpr);
+    mobile=width<=760;
+    cx=width/2; cy=height*(mobile ? .40 : .41);
+    radius=mobile?Math.min(113,width*.31):Math.min(width*.157,162);
+    nodes=topics.map((button,i)=>{
+      const box=button.getBoundingClientRect();
+      const x=box.left-bounds.left+box.width/2,y=box.top-bounds.top+30;
+      const tone=button.parentElement.style.getPropertyValue("--tone").trim();
+      const dx=x-cx,dy=y-cy;
+      const bend=i===4?0:(i<2?-1:1)*Math.abs(dx)*.24;
+      return {x,y,tone,mx:cx+dx*.49+(i===4?radius*.29:0),my:cy+dy*.49+bend};
+    });
+    texture();
+    draw();
+  }
+  function galaxy(time) {
+    const g=ctx,r=radius;
+    g.save(); g.translate(cx,cy); g.rotate(-.22); g.scale(1,.73);
+    g.save(); g.rotate(time*.042);
+    g.drawImage(dust,-r*2,-r*2,r*4,r*4); g.restore();
+    g.globalCompositeOperation="lighter";
+    for (let i=0;i<44;i++) {
+      const p=i/43, phase=time*.32+2.7*p;
+      g.beginPath();
+      for(let k=0;k<=180;k++){
+        const a=k*tau/180;
+        const dist=r*(.77+.165*p+.108*Math.sin(3*a+phase)+.055*Math.cos(2*a-time*.28+4*p));
+        g.lineTo(Math.cos(a)*dist,Math.sin(a)*dist);
+      }
+      g.closePath();
+      g.strokeStyle=i%3===0?"#82eefc3b":"#a69bff27";
+      g.lineWidth=.65;g.stroke();
+    }
+    g.restore();
+    g.save();
+    g.translate(cx,cy);
+    g.scale(1,.43);
+    halo(g,0,0,r*.95,"#050c22f5");
+    halo(g,0,0,r*.92,"#050c22f5");
+    g.restore();
+  }
+  function link(node,i,time) {
+    const {x,y,tone,mx,my}=node;
+    const chosen=i===active||i===hover;
+    const g=ctx;
+    g.save();
+    g.beginPath();g.moveTo(cx,cy);g.quadraticCurveTo(mx,my,x,y);
+    const gradient=g.createLinearGradient(cx,cy,x,y);
+    gradient.addColorStop(0,tone+"00");
+    gradient.addColorStop(.33,tone+"00");
+    gradient.addColorStop(.64,tone+(chosen?"ea":"92"));
+    gradient.addColorStop(1,tone+"33");
+    g.strokeStyle=gradient;g.lineWidth=chosen?1.6:1;g.stroke();
+    for(let p=0;p<2;p++){
+      const t=(time*.19+i*.28+p*.5)%1, u=1-t;
+      const sx=cx*u*u+2*mx*t*u+x*t*t,sy=cy*u*u+2*my*t*u+y*t*t;
+      if(Math.hypot(sx-cx,sy-cy)<radius*.57) continue;
+      g.globalAlpha=Math.sin(t*Math.PI);
+      spark(g,sx,sy,chosen?6:3.5,tone);
+    }
+    g.restore();
+  }
+  function emblem(node,i,time) {
+    const {x,y,tone}=node;
+    const g=ctx, chosen=i===active||i===hover;
+    g.save();g.translate(x,y);
+    if(mobile) g.scale(.84,.84);
+    halo(g,0,0,chosen?68:51,tone+(chosen?"66":"33"));
+    dot(g,0,0,28,"#091329");
+    dot(g,0,0,27,tone+(chosen?"38":"13"));
+    g.lineWidth=1.1;g.strokeStyle=tone+(chosen?"ff":"a3");g.stroke();
+    g.strokeStyle=tone;g.lineJoin="round";g.lineCap="round";g.lineWidth=1.85;
+    g.stroke(glyphs[i]);
+    const a=time*.43+i*1.85;
+    spark(g,27*Math.cos(a),27*Math.sin(a),chosen?5:3,tone);
+    g.restore();
+  }
+  function draw() {
+    if (!backdrop) return;
+    ctx.drawImage(backdrop,0,0,width,height);
+    const t=elapsed/1000;
+    for(const star of stars) {
+      ctx.globalAlpha=.65+.32*Math.sin(t*1.2+star[3]);
+      spark(ctx,star[0],star[1],star[2],"#c6e4ff");
+    }
+    ctx.globalAlpha=1;
+    nodes.forEach((node,i)=>link(node,i,t));
+    galaxy(t);
+    nodes.forEach((node,i)=>emblem(node,i,t));
+  }
+  function tick(now) {
+    if(!last) last=now-34;
+    if(now-last>=32) {
+      elapsed+=Math.min(80,now-last);last=now;draw();
+    }
+    frame=requestAnimationFrame(tick);
+  }
+  function schedule() {
+    cancelAnimationFrame(frame);last=0;
+    if(visible&&!stopped&&!document.hidden) frame=requestAnimationFrame(tick);
+    pause.classList.toggle("ny-play",stopped);
+    pause.title=stopped?"Play animation":"Pause animation";
+    pause.setAttribute("aria-label",pause.title);
+  }
+  function select(index) {
+    active=index===active?-1:index;
+    topics.forEach((b,i)=>b.setAttribute("aria-expanded",String(i===active)));
+    if(detail.firstElementChild) {
+      const old=detail.firstElementChild;
+      old.hidden=true;
+      topics.find(b=>b.getAttribute("aria-controls")===old.id).parentElement.appendChild(old);
+    }
+    if(active>=0) {
+      const button=topics[active];
+      const info=button.nextElementSibling;
+      detail.style.setProperty("--tone",button.parentElement.style.getPropertyValue("--tone"));
+      detail.appendChild(info);
+      info.hidden=false;
+      if (detail.getBoundingClientRect().bottom > window.innerHeight) {
+        detail.scrollIntoView({block:"nearest",behavior:motion.matches?"instant":"smooth"});
+      }
+    }
+    hint.textContent=active<0?"Select a research area to explore":"Select again to close";
+    draw();
+  }
+  topics.forEach((b,i)=>{
+    const info=b.nextElementSibling;
+    info.hidden=true;
+    b.setAttribute("aria-label",info.firstElementChild.textContent);
+    b.addEventListener("click",()=>select(i));
+    b.addEventListener("pointerenter",()=>{hover=i;draw();});
+    b.addEventListener("pointerleave",()=>{hover=-1;draw();});
+  });
+  root.addEventListener("keydown",e=>{if(e.key==="Escape"&&active!==-1) select(active);});
+  pause.hidden=false;
+  pause.addEventListener("click",()=>{stopped=!stopped;schedule();});
+  motion.addEventListener("change",()=>{stopped=motion.matches;schedule();});
+  document.addEventListener("visibilitychange",schedule);
+  root.classList.add("ny-on");
+  new ResizeObserver(resize).observe(sky);
+  if(window.IntersectionObserver) {
+    new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;schedule();}).observe(sky);
+  }
+  resize();schedule();
+})();
+</script>
