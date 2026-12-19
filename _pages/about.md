@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Undergraduate Student · Huazhong University of Science and Technology
+subtitle: UNDERGRADUATE STUDENT · HUAZHONG UNIVERSITY OF SCIENCE AND TECHNOLOGY
 profile:
   align: right
   image: nanxi-yi.jpg
