@@ -42,7 +42,7 @@ Beyond research, I enjoy tennis 🎾, debating 🎙️, traveling 🌌, piano �
 
 I envision a future in which human and machine intelligence co-evolve, expanding our capacity to understand life, transcend our existing limitations, and explore the vastness of the universe. I dream of traveling through space, but if that dream remains beyond my reach, I hope to see my robots carry our imagination with them—helping us explore and understand our world for the betterment of humanity.
 
-[Email](mailto:yinanxi010502@gmail.com) · [Google Scholar](https://scholar.google.com/citations?user=Y3Cx1I0AAAAJ&hl=en) · [GitHub](https://github.com/yinanxi) · [LinkedIn](https://www.linkedin.com/in/nanxi-yi-b157ab288/) · [CV](/assets/pdf/Nanxi_Yi_CV.pdf)
+[Email](mailto:yinanxi010502@gmail.com) · [Google Scholar](https://scholar.google.com/citations?user=Y3Cx1I0AAAAJ&hl=en) · [GitHub](https://github.com/yinanxi) · [LinkedIn](https://www.linkedin.com/in/nanxi-yi-b157ab288/) · [X](https://x.com/ynx_elantha) · [CV](/assets/pdf/Nanxi_Yi_CV.pdf)
 
 ### Research Interests
 
