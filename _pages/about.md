@@ -32,7 +32,7 @@ latest_posts:
 
 Hi! 👋 I am an undergraduate at **[Huazhong University of Science and Technology (HUST)](https://www.hust.edu.cn/)**, pursuing a B.Eng. in Biomedical Engineering, a second bachelor's degree in Computer Science and Technology, and a micro-major in Artificial Intelligence, Data Science, and Intelligent Computing, with graduation expected in June 2027.
 
-My research interests center on **AI for Science**, particularly AI-driven biological discovery. I aim to connect generative modeling, autonomous experimentation, and feedback-driven learning to close the loop between scientific design, experimental validation, and discovery.
+My research interests center on **AI for Science**, with a particular focus on the life sciences and medicine. I aim to develop AI systems that learn from scientific observations, generate hypotheses and designs, and support experimental and clinical interventions through feedback-driven learning.
 
 At **[MAIR Lab, HUST](https://mair-lab-hust.github.io/)**, I am fortunate to work with [Prof. Zhiyuan Ma](https://ponymzy.github.io/) on diffusion-model alignment, while leading the development of the Code Tutor agent for [EduNexus](/projects/edunexus/), a multi-agent learning platform. In summer 2025, I was fortunate to be a visiting student at the [Department of Electrical and Computer Engineering, North Carolina State University](https://ece.ncsu.edu/). In summer 2026, I joined [United Imaging Healthcare](https://www.united-imaging.com/en/) as a research intern, where I worked on an autonomous ultrasound scanning robot.
 
@@ -45,8 +45,9 @@ I dream of traveling through space, but if that dream remains beyond my reach, I
 ### Research Interests
 
 - **Generative AI for Biology:** protein and DNA sequence generation, variable-length generative modeling, protein design, and drug discovery.
-- **Autonomous Experimentation:** embodied AI, robot learning, and laboratory automation for autonomous wet-lab experiments.
-- **Active Learning for Science:** uncertainty-aware experiment selection, sequential decision-making, and continuous model refinement from experimental feedback.
+- **Autonomous Scientific Experimentation:** scientific agents, embodied AI, laboratory robotics, and automated wet-lab experimentation.
+- **Surgical AI & Medical Robotics:** surgical scene understanding, image-guided intervention, robotic task automation, and human–robot collaboration.
+- **Adaptive Learning & Decision-Making:** active learning, continual learning, reinforcement learning, and uncertainty-aware sequential decision-making from experimental and clinical feedback.
 
 ### News
 
