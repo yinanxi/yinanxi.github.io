@@ -32,7 +32,7 @@ latest_posts:
 
 Hi! 👋 I am an undergraduate at **[Huazhong University of Science and Technology (HUST)](https://www.hust.edu.cn/)**, pursuing a B.Eng. in Biomedical Engineering, a second bachelor's degree in Computer Science and Technology, and a micro-major in Artificial Intelligence, Data Science, and Intelligent Computing, with graduation expected in June 2027.
 
-My research interests center on **AI for Science**, with a particular focus on the life sciences and medicine. I aim to develop AI systems that learn from scientific observations, generate hypotheses and designs, and support experimental and clinical interventions through feedback-driven learning.
+My interest in **AI for Science** centers on how intelligent systems use feedback to decide what to do next. I want to connect generative models with autonomous labs so that experimental results guide the next round of protein design. I’m also drawn to surgical robots that refine their movements through touch and brain–computer interfaces that adapt alongside their users.
 
 At **[MAIR Lab, HUST](https://mair-lab-hust.github.io/)**, I am fortunate to work with [Prof. Zhiyuan Ma](https://ponymzy.github.io/) on diffusion-model alignment, while leading the development of the Code Tutor agent for [EduNexus](/projects/edunexus/), a multi-agent learning platform. In summer 2025, I was fortunate to be a visiting student at the [Department of Electrical and Computer Engineering, North Carolina State University](https://ece.ncsu.edu/). In summer 2026, I joined [United Imaging Healthcare](https://www.united-imaging.com/en/) as a research intern, where I worked on an autonomous ultrasound scanning robot.
 
